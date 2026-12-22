@@ -1,0 +1,91 @@
+:root {
+  --bg: #5c96a4;
+  --paper: #fbf8f6;
+  --ink: #b8736d;
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+*, *::before, *::after { box-sizing: border-box }
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: calc(14px + env(safe-area-inset-top, 0px)) env(safe-area-inset-right, 0px)
+           calc(14px + env(safe-area-inset-bottom, 0px)) env(safe-area-inset-left, 0px);
+  display: flex;
+  flex-direction: column;
+  color: var(--paper);
+  background: var(--bg);
+  font-family: Arial, sans-serif;
+}
+.card {
+  position: relative;
+  container-type: inline-size;
+  margin: auto;
+  flex: none;
+  width: min(100%, 460px);
+  width: min(100%, clamp(420px, 56.088svh, 600px));
+}
+.wm {
+  position: absolute;
+  inset: -47.8cqw 0 auto;
+  aspect-ratio: 1000 / 1140;
+  background: url(assets/marca-dagua.svg) center / contain no-repeat;
+  pointer-events: none;
+}
+.in { position: relative }
+h1 { margin: 0 }
+img { display: block }
+.logo { margin: auto; width: 65cqw; height: auto }
+.btns {
+  display: flex;
+  flex-direction: column;
+  margin: 7.702cqw auto 0;
+  width: 90.1772cqw;
+  gap: 4.2877cqw;
+}
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 46px;
+  height: 15.3131cqw;
+  border-radius: 3.618cqw;
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition: background-color 160ms, box-shadow 160ms, transform 160ms;
+}
+.icon {
+  position: absolute;
+  width: max(8.8cqw, 26px);
+  height: auto;
+  left: 6.6141cqw;
+  top: 50.0595%;
+  transform: translateY(-50%);
+}
+.caption {
+  width: auto;
+  height: max(3.2cqw, 11px);
+  transform: translateY(.2551cqw);
+}
+.btn:focus-visible { outline: 3px solid #173f4a; outline-offset: 4px }
+@media (hover: hover) {
+  .btn:hover { background-color: #fff; box-shadow: 0 .6cqw 2.5cqw #183e4926; transform: translateY(-.35cqw) }
+}
+.btn:active { background-color: #f6eeeb; transform: scale(.985) }
+@media (max-height: 400px) {
+  .card { width: min(100%,clamp(300px,106svh,420px)) }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn { transition: none }
+  .btn:hover, .btn:active { transform: none }
+}
+@media (forced-colors: active) {
+  .card { forced-color-adjust: none }
+  .btn:focus-visible { outline-color: #fff }
+}
